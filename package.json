@@ -52,7 +52,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "cf": "1.0.0-rc.2",
-    "jsdom": "^27.4.0",
+    "jsdom": "^31.0.1",
     "lucide": "0.468.0",
     "typescript": "~5.9.3",
     "vite": "^7.0.0",
