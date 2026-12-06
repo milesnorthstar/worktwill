@@ -39,17 +39,17 @@
     "bench:pagination": "cargo test --release -p worktwill-core disk_pagination_acceptance -- --ignored --nocapture --test-threads=1"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/api": "^2.13.0",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.0.0",
+    "@tauri-apps/cli": "^2.13.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.13",
-    "@types/react": "^19.0.0",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
     "cf": "1.0.0-rc.2",
     "jsdom": "^27.4.0",
